@@ -17,6 +17,19 @@ Python basics, git, conda, numpy, pandas and matplotlib: the foundations underne
 
 **Slides** (why git, why conda): open `session01/slides/index.html` in your browser by double-clicking it in your file explorer. Use ← / → to move between slides. No clone? On GitHub, open the file and use **Download raw file**.
 
+## Session 2: EDA, from numpy to "you drive" (`session02/`)
+
+How to take a dataset you've never seen and get it ready for a model: scaling with numpy, tasting the data with pandas, categorical features, feature engineering, and plots with seaborn. It ends with an EDA you run yourself, and a checklist for your assignment.
+
+| Notebook | Topic |
+|---|---|
+| `session02/01_numpy_scaling.ipynb` | Why kNN needs scaling, and standardisation in one line of numpy |
+| `session02/02_eda_pandas.ipynb` | A new dataset (penguins): missing values, one-hot encoding, new features |
+| `session02/03_plots.ipynb` | From matplotlib to seaborn: histograms, boxplots, pairplots, heatmaps |
+| `session02/04_your_eda.ipynb` | **Your turn:** EDA on the Titanic, mission by mission |
+
+Datasets: [Palmer Penguins](https://allisonhorst.github.io/palmerpenguins/) (Horst, Hill & Gorman, CC0) and the Titanic passenger list, both via [seaborn-data](https://github.com/mwaskom/seaborn-data).
+
 **Can't install anything, or your setup broke?** Click the "Open in Colab" badge at the top of any notebook. It runs in your browser, so you can keep following along.
 
 ---
